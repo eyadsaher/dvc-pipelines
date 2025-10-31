@@ -1,12 +1,6 @@
 ## IMDB Sentiment Classification with DVC Pipelines
 
-A small, reproducible machine learning pipeline that trains a sentiment classifier on the IMDB reviews dataset using DVC. The pipeline is split into clear stages: prepare data, make features, train, and evaluate. Parameters are centralized in `params.yaml` so you can experiment without editing code.
-
-### Why this project
-- **Reproducible**: Same data + params + code → same results.
-- **Modular**: Each step has a single responsibility and can be swapped independently.
-- **Cached**: DVC re-runs only stages affected by changes.
-- **Beginner‑friendly**: Simple baseline with `LogisticRegression` and TF‑IDF features.
+A small, reproducible machine learning pipeline that trains a sentiment classifier on the IMDB reviews dataset using DVC. The pipeline is split into clear stages: prepare data, make features, train, and evaluate. Parameters are centralized in `params.yaml`
 
 ---
 
